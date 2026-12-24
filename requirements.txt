@@ -1,0 +1,4 @@
+# Faqat tadqiqot skriptlari uchun (bot uchun kerak emas)
+pandas==3.1.2
+matplotlib==3.11.2
+numpy==2.5.5
