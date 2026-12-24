@@ -1,0 +1,92 @@
+{
+  "users": 1958,
+  "windows": 10986,
+  "regression": {
+    "solved_count": {
+      "coef": 10.82,
+      "lo": 5.68,
+      "hi": 24.54,
+      "n_windows": 7412
+    },
+    "active_days": {
+      "coef": -20.0,
+      "lo": -29.3,
+      "hi": -14.2,
+      "n_windows": 7412
+    },
+    "difficulty_gap": {
+      "coef": 20.72,
+      "lo": 13.51,
+      "hi": 27.92,
+      "n_windows": 7412
+    },
+    "hard_share": {
+      "coef": 9.75,
+      "lo": 3.44,
+      "hi": 16.21,
+      "n_windows": 7412
+    },
+    "tag_count": {
+      "coef": 14.66,
+      "lo": 10.27,
+      "hi": 19.01,
+      "n_windows": 7412
+    },
+    "upsolve_share": {
+      "coef": -6.49,
+      "lo": -10.07,
+      "hi": -2.21,
+      "n_windows": 7412
+    },
+    "fail_share": {
+      "coef": -1.33,
+      "lo": -4.8,
+      "hi": 2.26,
+      "n_windows": 7412
+    }
+  },
+  "regression_no_momentum": {
+    "solved_count": {
+      "coef": 10.78,
+      "lo": 5.66,
+      "hi": 24.56,
+      "n_windows": 7412
+    },
+    "active_days": {
+      "coef": -20.01,
+      "lo": -29.33,
+      "hi": -14.15,
+      "n_windows": 7412
+    },
+    "difficulty_gap": {
+      "coef": 20.57,
+      "lo": 13.19,
+      "hi": 27.95,
+      "n_windows": 7412
+    },
+    "hard_share": {
+      "coef": 9.9,
+      "lo": 3.6,
+      "hi": 16.5,
+      "n_windows": 7412
+    },
+    "tag_count": {
+      "coef": 14.56,
+      "lo": 10.23,
+      "hi": 18.77,
+      "n_windows": 7412
+    },
+    "upsolve_share": {
+      "coef": -6.65,
+      "lo": -10.36,
+      "hi": -2.17,
+      "n_windows": 7412
+    },
+    "fail_share": {
+      "coef": -1.19,
+      "lo": -4.53,
+      "hi": 2.34,
+      "n_windows": 7412
+    }
+  }
+}
